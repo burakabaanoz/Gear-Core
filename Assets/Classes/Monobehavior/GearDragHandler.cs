@@ -31,6 +31,7 @@ public class GearDragHandler : MonoBehaviour, IBeginDragHandler, IDragHandler, I
         rectTransform.SetAsLastSibling();
 
         GetComponent<CanvasGroup>().blocksRaycasts = false;
+        OnAnyGearMoved?.Invoke();
     }
 
     public void OnDrag(PointerEventData eventData)
@@ -169,6 +170,7 @@ public class GearDragHandler : MonoBehaviour, IBeginDragHandler, IDragHandler, I
         {
             rectTransform.SetParent(currentSlot.transform);
             currentSlot.SetGear(gameObject);
+            NotifyMovedWithDelay();
         }
     }
 

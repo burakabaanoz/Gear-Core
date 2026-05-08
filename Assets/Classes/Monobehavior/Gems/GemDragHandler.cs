@@ -1,6 +1,6 @@
 using UnityEngine;
 using UnityEngine.EventSystems;
-
+using System;
 [RequireComponent(typeof(CanvasGroup))]
 public class GemDragHandler : MonoBehaviour, IBeginDragHandler, IDragHandler, IEndDragHandler
 {
@@ -10,7 +10,7 @@ public class GemDragHandler : MonoBehaviour, IBeginDragHandler, IDragHandler, IE
     private Transform originalParent;
     private Vector3 originalPosition;
     private GemPickup gemPickup;
-
+    public static event Action OnAnyGemMoved;
     private void Awake()
     {
         rectTransform = GetComponent<RectTransform>();
@@ -27,6 +27,7 @@ public class GemDragHandler : MonoBehaviour, IBeginDragHandler, IDragHandler, IE
         rectTransform.SetParent(canvas.transform);
         rectTransform.SetAsLastSibling();
         canvasGroup.blocksRaycasts = false;
+        OnAnyGemMoved?.Invoke();
     }
 
     public void OnDrag(PointerEventData eventData)
@@ -47,12 +48,15 @@ public class GemDragHandler : MonoBehaviour, IBeginDragHandler, IDragHandler, IE
             {
                 GemRunManager.Instance?.ConsumeActiveGem(gemPickup);
                 Destroy(gameObject);
+                OnAnyGemMoved?.Invoke();
                 return;
             }
         }
 
         rectTransform.SetParent(originalParent);
         rectTransform.position = originalPosition;
+
+        OnAnyGemMoved?.Invoke();
     }
 
     private Gear GetGearUnderPointer(PointerEventData eventData)
