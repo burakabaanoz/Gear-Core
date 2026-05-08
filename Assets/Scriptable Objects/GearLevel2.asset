@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 430c3e8eb97c125439bb057fdbf18fe7, type: 3}
+  m_Name: GearLevel2
+  m_EditorClassIdentifier: Assembly-CSharp::GearData
+  gearName: Gear LVL 2
+  gearSprite: {fileID: 3139958164862666837, guid: 91b9c641673fc9d4094009c11370af02, type: 3}
+  cooldownIcon: {fileID: 0}
+  useChargeSystem: 0
+  chanceOfAppear: 0
+  gearEffect: 1.5
+  canRotate: 1
+  isGameStarted: 0
+  canApplyGem: 0
+  price: 10
+  canMerge: 1
+  nextLevelData: {fileID: 11400000, guid: 2f9bc241032272044b3457a6848853f3, type: 2}
+  behaviorPrefab: {fileID: 0}
+  generatedAlly: {fileID: 0}

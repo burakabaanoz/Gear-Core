@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 430c3e8eb97c125439bb057fdbf18fe7, type: 3}
+  m_Name: GearCreateOkcu
+  m_EditorClassIdentifier: Assembly-CSharp::GearData
+  gearName: GearCreate
+  gearSprite: {fileID: -7279085168702555242, guid: 2e8cdd635ffb26e4794dbffa90ba62ac, type: 3}
+  cooldownIcon: {fileID: -1957473574105466103, guid: 234d832cdf2317c40859a8a46a0c59f4, type: 3}
+  useChargeSystem: 1
+  chanceOfAppear: 10
+  gearEffect: 0
+  canRotate: 1
+  isGameStarted: 0
+  canApplyGem: 1
+  canApplyBlueGem: 1
+  price: 10
+  canMerge: 0
+  nextLevelData: {fileID: 0}
+  behaviorPrefab: {fileID: 5958351222150486223, guid: 037affb4d6982f546bd354c9bcb14044, type: 3}
+  generatedAlly: {fileID: 11400000, guid: 5cfb6886f739b534986f51fa491f0536, type: 2}
