@@ -196,13 +196,6 @@ DOTween paketi projede yoksa Asset Store veya Package Manager üzerinden eklenme
 
 ---
 
-
-## 📚 Dokümantasyon
-
-Projenin tasarım kararları, literatür taraması ve deneysel sonuçları **Bitirme Projesi Raporu**'nda ayrıntılı olarak anlatılmıştır.
-
----
-
 ## 👤 Geliştirici
 
 **Burak Abanoz**
@@ -212,11 +205,6 @@ Konya Teknik Üniversitesi · Mühendislik ve Doğa Bilimleri Fakültesi · Bilg
 
 ---
 
-## 📄 Lisans
-
-Lisans bilgisi henüz eklenmedi. Depoya bir `LICENSE` dosyası eklendiğinde burada belirtilecektir.
-
----
 
 <div align="center">
 <sub>GearCore · Konya Teknik Üniversitesi Bitirme Projesi · 2026</sub>
