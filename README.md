@@ -196,22 +196,6 @@ DOTween paketi projede yoksa Asset Store veya Package Manager üzerinden eklenme
 
 ---
 
-## ⚠️ Bilinen sorunlar ve yol haritası
-
-**Bilinen sorunlar**
-- Birden fazla ally aynı düşmana burn uyguladığında birden fazla `BurnRoutine` paralel çalışıyor ve hasar beklenenden yüksek olabiliyor. Çözüm olarak mevcut coroutine'i durdurmak veya burn stack sayısını sınırlamak planlanıyor
-- Hızlı sahne geçişlerinde event aboneliklerinin `OnDestroy` içinde sistematik kaldırılması gerekiyor
-- `AudioManager` içindeki `PlayGemApplied()` ve `PlayAttackSound()` sessize alma durumunda da çalıyor. Tüm ses metotları `GetFinalVolume()` kullanacak şekilde düzeltilecek
-- Farklı ekran çözünürlüklerinde ve cihaz profillerinde kapsamlı mobil test henüz tamamlanmadı
-
-**Yol haritası**
-- [ ] Yeni gem tipleri (hız artışı, zehir alanı, kalkan)
-- [ ] Yeni düşman çeşitleri (zırhlı, uçan, boss)
-- [ ] Ally ve enemy için object pooling
-- [ ] Çevrimiçi liderlik tablosu ve bulut senkronizasyonu
-- [ ] Daha zengin merge zincirleri ve görsel geri bildirim
-
----
 
 ## 📚 Dokümantasyon
 
