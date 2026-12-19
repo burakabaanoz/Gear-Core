@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2c446055ab879f94293f0b0b82733ca5, type: 3}
+  m_Name: Ally1
+  m_EditorClassIdentifier: Assembly-CSharp::AllyData
+  allyName: "Yak\u0131n Menzilli"
+  allyHealth: 50
+  allyMaxHealth: 50
+  moveSpeed: 1
+  attackRange: 0.75
+  attackDamage: 10
+  attackCooldown: 1
+  sprite: {fileID: -2685602294161204932, guid: d98c58b6275c2cb43a71619fb24e23bb, type: 3}
+  attackSound: {fileID: 8300000, guid: 31e59bca7b0c6fc44bfbae43639bb1dc, type: 3}
+  unlockAtLevel: 1
+  description: "Vadinin o tatl\u0131 ama korkusuz koruyucular\u0131! Boylar\u0131n\u0131n
+    k\xFC\xE7\xFCkl\xFC\u011F\xFCne ald\u0131r\u0131\u015F etmeden en b\xFCy\xFCk
+    d\xFC\u015Fmanlar\u0131n bile \xFCzerine g\xF6zlerini k\u0131rpmadan atlarlar.
+    \xD6n saflarda g\xF6\u011F\xFCs g\xF6\u011F\xFCse \xE7arp\u0131\u015Farak merkez
+    \xFCss\xFC i\xE7in sars\u0131lmaz bir etten duvar \xF6rerler. Silahlar\u0131
+    k\xFC\xE7\xFCk olabilir ama kalpleri ve cesaretleri da\u011Flar kadar b\xFCy\xFCkt\xFCr!"

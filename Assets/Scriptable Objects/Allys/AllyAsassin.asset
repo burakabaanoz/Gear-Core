@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2c446055ab879f94293f0b0b82733ca5, type: 3}
+  m_Name: AllyAsassin
+  m_EditorClassIdentifier: 
+  allyName: "Suikast\xE7i"
+  allyHealth: 1
+  allyMaxHealth: 1
+  moveSpeed: 3
+  attackRange: 1
+  attackDamage: 15
+  attackCooldown: 1
+  sprite: {fileID: 1009011214373139912, guid: c6f1e9df2566a184dad8dcbc61c252ea, type: 3}
+  attackSound: {fileID: 8300000, guid: 31e59bca7b0c6fc44bfbae43639bb1dc, type: 3}
+  unlockAtLevel: 1
+  description: "G\xF6lgelerde dans eden g\xF6r\xFCnmez \u015Fim\u015Fekler! O kadar
+    h\u0131zl\u0131 ve atiktirler ki, d\xFC\u015Fman savunmas\u0131n\u0131n aras\u0131ndan
+    s\xFCz\xFCl\xFCp en arkadaki tehlikeli hedefleri (\xF6zellikle o sinir bozucu
+    d\xFC\u015Fman ok\xE7ular\u0131n\u0131) saniyeler i\xE7inde alt ederler. D\xFC\u015Fman
+    neye u\u011Frad\u0131\u011F\u0131n\u0131 anlad\u0131\u011F\u0131nda, onlar \xE7oktan
+    g\xF6revini tamamlam\u0131\u015F olur."

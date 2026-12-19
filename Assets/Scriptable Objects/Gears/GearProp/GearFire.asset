@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 430c3e8eb97c125439bb057fdbf18fe7, type: 3}
+  m_Name: GearFire
+  m_EditorClassIdentifier: Assembly-CSharp::GearData
+  gearName: "Ate\u015F Topu \xC7ark\u0131"
+  gearSprite: {fileID: 1691157309563386720, guid: 2d10be1817da4ef40b21fed42cd7021f, type: 3}
+  cooldownIcon: {fileID: 21300000, guid: c39cb9efe64afe34cb0d561474561ab9, type: 3}
+  useChargeSystem: 1
+  chanceOfAppear: 5
+  gearEffect: 0
+  chargePerStep: 0.33
+  unlockAtLevel: 1
+  description: "S\xFCrt\xFCnme kuvvetini vadinin sihriyle harmanlayan, olduk\xE7a
+    s\u0131cakkanl\u0131 bir \xE7ark! Ba\u011Fl\u0131 oldu\u011Fu sistem her tetiklendi\u011Finde
+    namlusunda biriktirdi\u011Fi alevleri d\xFC\u015Fman saflar\u0131na kavurucu
+    bir ate\u015F topu olarak f\u0131rlat\u0131r. Vadinin en so\u011Fuk g\xFCnlerinde
+    bile sava\u015F alan\u0131n\u0131 an\u0131nda \u0131s\u0131t\u0131r."
+  canRotate: 1
+  isGameStarted: 0
+  canApplyGem: 1
+  canApplyBlueGem: 0
+  price: 8
+  canMerge: 0
+  nextLevelData: {fileID: 0}
+  behaviorPrefab: {fileID: 6074502124840377993, guid: d6912e9db98085a45b3d4327abfe2d11, type: 3}
+  generatedAlly: {fileID: 0}

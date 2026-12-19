@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d935e8068df78be4690776a48f6083b4, type: 3}
+  m_Name: EnemyMelee
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyData
+  enemyName: "D\xFC\u015Fman Yak\u0131n Menzil"
+  enemyHealth: 40
+  enemyMaxHealth: 40
+  moveSpeed: 1
+  attackRange: 0.75
+  attackDamage: 10
+  attackCooldown: 1
+  sprite: {fileID: -871724076637515715, guid: a8ac94241c414e545b229b670cba84e1, type: 3}
+  attackSound: {fileID: 8300000, guid: 31e59bca7b0c6fc44bfbae43639bb1dc, type: 3}
+  unlockAtLevel: 1
+  description: "Vadinin en inat\xE7\u0131 ve sab\u0131rs\u0131z sakinleri! Boylar\u0131na
+    poslar\u0131na bakmadan do\u011Frudan merkez \xFCss\xFCne do\u011Fru ko\u015Fturup
+    her \u015Feye kafa atmaya bay\u0131l\u0131rlar. Strateji veya planlama umurlar\u0131nda
+    de\u011Fildir; sadece hedefe kilitlenir ve sald\u0131r\u0131rlar. O k\u0131zg\u0131n
+    bak\u0131\u015Flar\u0131na kan\u0131p onlar\u0131 hafife al\u0131rsan, \xFCss\xFCn\xFCn
+    duvarlar\u0131nda koca bir delik a\xE7abilirler."

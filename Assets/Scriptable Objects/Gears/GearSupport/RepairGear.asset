@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 430c3e8eb97c125439bb057fdbf18fe7, type: 3}
+  m_Name: RepairGear
+  m_EditorClassIdentifier: 
+  gearName: "Can \xC7ark\u0131"
+  gearSprite: {fileID: 3881306963806110856, guid: 5dd314f413d9c6c4bb1fe957ed143a6c, type: 3}
+  cooldownIcon: {fileID: 21300040, guid: 1eaee135ce037439d925cee5e41ce026, type: 3}
+  useChargeSystem: 1
+  chanceOfAppear: 5
+  gearEffect: 0
+  chargePerStep: 0.05
+  unlockAtLevel: 3
+  description: "\xDCss\xFCn\xFCn en sad\u0131k ve en vefakar destek\xE7isi. Di\u011Fer
+    \xE7arklar cephede \xE7arp\u0131\u015F\u0131rken, o yorulmak bilmeden merkez
+    \xFCss\xFCn\xFCn ald\u0131\u011F\u0131 hasarlar\u0131 onar\u0131r ve can\u0131n\u0131
+    yeniler. D\xFC\u015Fmanlar duvarlar\u0131na ne kadar sert vurursa vursun, bu
+    \xE7ark d\xF6nd\xFCk\xE7e ayakta kalma umudun hep taze kal\u0131r."
+  canRotate: 1
+  isGameStarted: 0
+  canApplyGem: 0
+  canApplyBlueGem: 0
+  price: 20
+  canMerge: 0
+  nextLevelData: {fileID: 0}
+  behaviorPrefab: {fileID: 9030419695889505928, guid: e93857a45168c1244862e7b89a27400e, type: 3}
+  generatedAlly: {fileID: 0}

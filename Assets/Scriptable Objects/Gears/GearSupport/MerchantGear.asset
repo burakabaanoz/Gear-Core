@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 430c3e8eb97c125439bb057fdbf18fe7, type: 3}
+  m_Name: MerchantGear
+  m_EditorClassIdentifier: 
+  gearName: "Alt\u0131n \xC7ark\u0131"
+  gearSprite: {fileID: -9143839872196844215, guid: 7e719eb7c9f83d143b22fa8348040bf5, type: 3}
+  cooldownIcon: {fileID: 21300000, guid: 5ed5157cf45e6ee409511594fb89377b, type: 3}
+  useChargeSystem: 1
+  chanceOfAppear: 10
+  gearEffect: 0
+  chargePerStep: 0.1
+  unlockAtLevel: 2
+  description: "Di\u015Flilerinin aras\u0131nda her zaman parlak alt\u0131nlar \u015F\u0131ng\u0131rdayan,
+    ticari zekas\u0131 y\xFCksek kurnaz bir \xE7ark. Sistemin her d\xF6nd\xFC\u011F\xFCnde
+    kasan\u0131 doldurur ve d\xFCkkandan o \xE7ok ihtiyac\u0131n olan yeni \xE7arklar\u0131
+    alabilmen i\xE7in ekonomini tek ba\u015F\u0131na ayakta tutar. Sava\u015F\u0131n
+    sadece k\u0131l\u0131\xE7la de\u011Fil, parayla da kazan\u0131ld\u0131\u011F\u0131n\u0131n
+    en b\xFCy\xFCk kan\u0131t\u0131!"
+  canRotate: 1
+  isGameStarted: 0
+  canApplyGem: 0
+  canApplyBlueGem: 0
+  price: 15
+  canMerge: 0
+  nextLevelData: {fileID: 0}
+  behaviorPrefab: {fileID: 1467504362836736054, guid: 982e0b229b331df4a965c8fe31e7f1b2, type: 3}
+  generatedAlly: {fileID: 0}

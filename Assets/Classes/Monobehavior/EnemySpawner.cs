@@ -3,9 +3,12 @@ using System.Collections;
 using TMPro;
 using UnityEngine.UI;
 using DG.Tweening;
+using System.Collections.Generic;
 public class EnemySpawner : MonoBehaviour
 {
     public EnemyBehavior enemyPrefab;
+    [Header("Master Enemy List")]
+    public EnemyData[] allEnemyTypes;
     public EnemyData[] enemyTypes;
     public Transform[] spawnPoints;
     public GameObject onShop;
@@ -32,6 +35,7 @@ public class EnemySpawner : MonoBehaviour
     public static EnemySpawner Instance;
     private void Start()
     {
+        BuildEnemyPoolForCurrentLevel();
         waveProgressFill.fillAmount = (float)currentBaseHealth / maxBaseHealth;
         currentBaseHealth = maxBaseHealth;
         UpdateBaseHealthBar();
@@ -174,5 +178,25 @@ public class EnemySpawner : MonoBehaviour
     {
         healthCountText.text = "Can : " + currentBaseHealth.ToString();
     }
+    private void BuildEnemyPoolForCurrentLevel()
+    {
+        List<EnemyData> allowedEnemies = new List<EnemyData>();
 
+        // Oyuncunun O AN GÝRDÝÐÝ bölümü al
+        int currentPlayingLevel = LevelProgressManager.Instance != null ? LevelProgressManager.Instance.SelectedLevel : 1;
+
+        foreach (EnemyData enemy in allEnemyTypes)
+        {
+            // Oynanan bölüm, düþmanýn çýkma seviyesine eþit veya büyükse listeye al
+            if (enemy != null && currentPlayingLevel >= enemy.unlockAtLevel)
+            {
+                allowedEnemies.Add(enemy);
+            }
+        }
+
+        // Filtrelenmiþ listeyi aktif düþman dizisine aktar
+        enemyTypes = allowedEnemies.ToArray();
+
+        Debug.Log($"Düþman havuzu oluþturuldu. Bu bölümde çýkacak düþman türü sayýsý: {enemyTypes.Length}");
+    }
 }

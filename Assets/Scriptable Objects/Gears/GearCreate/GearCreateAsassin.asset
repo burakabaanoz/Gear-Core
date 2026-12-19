@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 430c3e8eb97c125439bb057fdbf18fe7, type: 3}
+  m_Name: GearCreateAsassin
+  m_EditorClassIdentifier: 
+  gearName: "Suikast\xE7i Olu\u015Fturucu"
+  gearSprite: {fileID: 7490623755312563531, guid: bccd115b98b478548915614a4c1ef5db, type: 3}
+  cooldownIcon: {fileID: 1009011214373139912, guid: c6f1e9df2566a184dad8dcbc61c252ea, type: 3}
+  useChargeSystem: 1
+  chanceOfAppear: 5
+  gearEffect: 0
+  chargePerStep: 0.33
+  unlockAtLevel: 10
+  description: "Sessiz ve inan\u0131lmaz bir h\u0131zla d\xF6nen, g\xF6lgelere kar\u0131\u015Fm\u0131\u015F
+    gizemli bir \xE7ark. Mekanizmas\u0131 her tamamland\u0131\u011F\u0131nda, d\xFC\u015Fman\u0131n
+    zay\u0131f noktalar\u0131na aniden sald\u0131ran \xE7evik suikast\xE7\u0131lar\u0131
+    sahaya s\xFCrer. Vadinin en tehlikeli ve g\xF6r\xFCnmez silah\u0131 bu di\u015Flilerin
+    aras\u0131nda sakl\u0131."
+  canRotate: 1
+  isGameStarted: 0
+  canApplyGem: 1
+  canApplyBlueGem: 1
+  price: 20
+  canMerge: 0
+  nextLevelData: {fileID: 0}
+  behaviorPrefab: {fileID: 5958351222150486223, guid: 037affb4d6982f546bd354c9bcb14044, type: 3}
+  generatedAlly: {fileID: 11400000, guid: 56739aad5f5729e4888596271520b1ad, type: 2}

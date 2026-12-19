@@ -42,7 +42,8 @@ public class TutorialManager : MonoBehaviour
 
     private GameObject currentFocusedObject = null;
     private GameObject tutorialGear = null;
-    private GearData mergeableGearData = null;
+    public GearData mergeableGearData = null;
+    public ShopManager shopManager = null;
 
     private void Awake()
     {
@@ -62,10 +63,6 @@ public class TutorialManager : MonoBehaviour
         {
             StartCoroutine(InitTutorialRoutine());
             return;
-            if (PlayerPrefs.GetInt("TUTORIAL_COMPLETED", 0) == 0)
-            {
-                
-            }
         }
 
         EndTutorial();
@@ -326,7 +323,7 @@ public class TutorialManager : MonoBehaviour
     {
         if (dataToForce == null) return;
 
-        ShopManager shopManager = FindFirstObjectByType<ShopManager>();
+        
         if (shopManager != null && shopManager.gearPrefab != null)
         {
             Slot shopSlot = shopManager.GetSlotAt(shopIndexX, 0);

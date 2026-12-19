@@ -16,7 +16,7 @@ public class SlotManager : MonoBehaviour
     public static Slot[,] slots;
     private void Awake()
     {
-        GoldManager.Instance.ResetGold(100);
+        GoldManager.Instance.ResetGold(PlayerDataManager.Instance.StartingGoldAmount);
         Application.targetFrameRate = 60;
         QualitySettings.vSyncCount = 0;
     }

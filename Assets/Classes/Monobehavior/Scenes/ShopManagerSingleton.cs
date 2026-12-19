@@ -1,64 +1,32 @@
 using TMPro;
 using UnityEngine;
+using System;
 
 public class ShopManagerSingleton : MonoBehaviour
 {
-    
 
-    private void Awake()
+
+    // Tüm upgrade panelleri için standart bir UI þablonu oluþturuyoruz
+    [Serializable]
+    public struct UpgradeUIElements
     {
-      
+        public TextMeshProUGUI levelText;
+        public TextMeshProUGUI costText;
     }
 
-    // Oyuncunun sahip olduðu elmas miktarý
-    private int diamonds = 0;
-
-    public int Diamonds => diamonds; // read-only property
-
-    // Elmas ekleme
-    public void AddDiamonds(int amount)
-    {
-        diamonds += amount;
-        UIManager.Instance.UpdateDiamondUI(diamonds);
-
-    }
-
-    public void BuyAttackDamageUpgrade()
-    {
-        PlayerDataManager.Instance.BuyAttackDamageUpgrade();
-        UpdateLevelText();
-    }
-    // Elmas harcama
-    public bool SpendDiamonds(int amount)
-    {
-        if (diamonds < amount) return false;
-        diamonds -= amount;
-        UIManager.Instance.UpdateDiamondUI(diamonds);
-        return true;
-    }
-
-    [SerializeField] private TextMeshProUGUI levelText;
-    [SerializeField] private TextMeshProUGUI attackDamageCost;
+    [Header("Upgrade UI Panels")]
+    [SerializeField] private UpgradeUIElements attackUpgradeUI;
+    [SerializeField] private UpgradeUIElements goldUpgradeUI;
+    // Yeni bir yükseltme (örn: Base Health) eklediðinde sadece buraya yeni bir UpgradeUIElements ekleyeceksin.
 
     private void Start()
     {
-        UpdateLevelText();
+        UpdateAllUpgradeTexts();
     }
 
-    public void UpdateLevelText()
-    {
-        if (PlayerDataManager.Instance == null) return;
-
-        int level = PlayerDataManager.Instance.AttackDamageUpgradeLevel;
-        levelText.text = "Lv. " + level;
-
-        int cost = PlayerDataManager.Instance.CurrentAttackUpgradeCost;
-        attackDamageCost.text = "" + cost;
-
-
-    }
     private void OnEnable()
     {
+        // PlayerDataManager'da bir kayýt iþlemi olduðunda (örneðin veri sýfýrlandýðýnda) UI'ý otomatik güncelle
         PlayerDataManager.OnDataSaved += HandleDataSaved;
     }
 
@@ -69,6 +37,63 @@ public class ShopManagerSingleton : MonoBehaviour
 
     private void HandleDataSaved()
     {
-        UpdateLevelText();
+        UpdateAllUpgradeTexts();
     }
+
+    #region BUTON FONKSÝYONLARI
+
+    // Bu fonksiyonlarý Unity'de ilgili satýn alma butonlarýnýn OnClick() eventine baðlayacaksýn
+    public void BuyAttackDamageUpgrade()
+    {
+        // Elmas yeterliliði ve düþme iþlemi zaten PlayerDataManager içinde yapýlýyor.
+        PlayerDataManager.Instance.BuyAttackDamageUpgrade();
+        UpdateAllUpgradeTexts(); // UI'ý tazele
+    }
+
+    public void BuyStartingGoldUpgrade()
+    {
+        PlayerDataManager.Instance.BuyStartingGoldUpgrade();
+        UpdateAllUpgradeTexts(); 
+    }
+
+    #endregion
+
+    #region UI GÜNCELLEME FONKSÝYONLARI
+
+    public void UpdateAllUpgradeTexts()
+    {
+        if (PlayerDataManager.Instance == null) return;
+
+        // Hasar Yükseltmesi UI Güncellemesi
+        UpdateSingleUpgradeUI(
+            attackUpgradeUI, 
+            PlayerDataManager.Instance.AttackDamageUpgradeLevel, 
+            PlayerDataManager.Instance.CurrentAttackUpgradeCost
+        );
+
+        // Altýn Yükseltmesi UI Güncellemesi
+        UpdateSingleUpgradeUI(
+            goldUpgradeUI, 
+            PlayerDataManager.Instance.StartingGoldUpgradeLevel, 
+            PlayerDataManager.Instance.CurrentGoldUpgradeCost
+        );
+        
+        // Yeni upgrade eklendiðinde sadece buraya bir satýr daha UpdateSingleUpgradeUI yazman yetecek.
+    }
+
+    // Herhangi bir upgrade UI'ýný güncellemek için standart, tekrar kullanýlabilir fonksiyon
+    private void UpdateSingleUpgradeUI(UpgradeUIElements uiElements, int level, int cost)
+    {
+        if (uiElements.levelText != null)
+        {
+            uiElements.levelText.text = "Lv. " + level;
+        }
+
+        if (uiElements.costText != null)
+        {
+            uiElements.costText.text = cost.ToString();
+        }
+    }
+
+    #endregion
 }

@@ -29,23 +29,30 @@ public class ShopManager : MonoBehaviour
     public TextMeshProUGUI[] goldTexts;// Normal gear prefab
 
     public static Slot[,] slots;
+    [Header("Master Gear List")]
+    public List<GearData> allAvailableGears = new List<GearData>();
     [SerializeField]
     private List<GearData> gearDatas = new List<GearData>();
-    [SerializeField] private List<int> firstWaveIndexes = new List<int> { 0, 2, 3 };
+    [Header("Starter Gears (Ýlk Wave)")]
+    [SerializeField] private List<GearData> startingGears = new List<GearData>();
     private void Awake()
     {
     }
 
     private void Start()
     {
+        BuildShopPoolForCurrentLevel();
+
         if (GameManager.Instance != null)
             GameManager.Instance.OnWaveEnded += OnWaveEnded;
+
         CreateGrid();
+
         foreach (GearData data in gearDatas)
         {
             data.isGameStarted = false;
         }
-        SpawnOtherGears(3); //3 tane normal gear ekle
+        SpawnOtherGears(3);
     }
 
     private void CreateGrid()
@@ -166,19 +173,18 @@ public class ShopManager : MonoBehaviour
 
             bool isFirstWave = GameManager.Instance != null && GameManager.Instance.currentWave == 0;
 
-            if (isFirstWave && placed < firstWaveIndexes.Count)
+            // YENÝ VE TEMÝZ MANTIK
+            if (isFirstWave && placed < startingGears.Count)
             {
-                int index = firstWaveIndexes[placed];
-
-                if (index >= 0 && index < gearDatas.Count)
-                    selectedData = gearDatas[index];
-                else
-                    selectedData = GetRandomGearByChance();
+                // Artýk listede kaçýncý sýraya denk geldiðini bulmaya çalýþmýyoruz.
+                // Editörden verdiðimiz çarký doðrudan alýyoruz.
+                selectedData = startingGears[placed];
             }
             else
             {
                 selectedData = GetRandomGearByChance();
             }
+
             gearComp.gearData = selectedData;
             gearComp.BindPriceText(goldTexts[placed]);
             gear.transform.localPosition = Vector3.zero;
@@ -239,5 +245,23 @@ public class ShopManager : MonoBehaviour
         }
 
         return gearDatas[gearDatas.Count - 1];
+    }
+
+    private void BuildShopPoolForCurrentLevel()
+    {
+        gearDatas.Clear();
+
+        // Oyuncunun ulaþtýðý en yüksek bölümü al (Örn: 5. bölümdeyse 1,2,3,4,5'teki tüm çarklar açýlýr)
+        int highestLevel = LevelProgressManager.Instance != null ? LevelProgressManager.Instance.HighestUnlockedLevel : 1;
+
+        foreach (GearData gear in allAvailableGears)
+        {
+            if (gear != null && highestLevel >= gear.unlockAtLevel)
+            {
+                gearDatas.Add(gear);
+            }
+        }
+
+        Debug.Log($"Shop havuzu oluþturuldu. Aktif çark sayýsý: {gearDatas.Count}");
     }
 }

@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 430c3e8eb97c125439bb057fdbf18fe7, type: 3}
+  m_Name: GearCreateChar
+  m_EditorClassIdentifier: Assembly-CSharp::GearData
+  gearName: "Yak\u0131n D\xF6v\xFC\u015F\xE7\xFC Olu\u015Fturucu"
+  gearSprite: {fileID: -7279085168702555242, guid: 2e8cdd635ffb26e4794dbffa90ba62ac, type: 3}
+  cooldownIcon: {fileID: -2685602294161204932, guid: d98c58b6275c2cb43a71619fb24e23bb, type: 3}
+  useChargeSystem: 1
+  chanceOfAppear: 10
+  gearEffect: 0
+  chargePerStep: 0.33
+  unlockAtLevel: 0
+  description: "Vadinin en g\xFCvenilir ve \xE7al\u0131\u015Fkan asker \xFCretim
+    merkezi! Di\u015Flileri kararl\u0131l\u0131kla d\xF6nd\xFC\u011F\xFCnde, \xF6n
+    saflarda d\xFC\u015Fmanla g\xF6\u011F\xFCs g\xF6\u011F\xFCse \xE7arp\u0131\u015Fmaktan
+    asla korkmayan cesur sava\u015F\xE7\u0131lar\u0131 cepheye yollar. Sa\u011Flam
+    bir savunma hatt\u0131n\u0131n sars\u0131lmaz omurgas\u0131d\u0131r."
+  canRotate: 1
+  isGameStarted: 0
+  canApplyGem: 1
+  canApplyBlueGem: 1
+  price: 10
+  canMerge: 0
+  nextLevelData: {fileID: 0}
+  behaviorPrefab: {fileID: 5958351222150486223, guid: 037affb4d6982f546bd354c9bcb14044, type: 3}
+  generatedAlly: {fileID: 11400000, guid: 2e71bdbf53af08b4ab6930c0546ccd68, type: 2}

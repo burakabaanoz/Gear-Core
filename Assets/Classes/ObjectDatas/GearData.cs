@@ -12,6 +12,10 @@ public class GearData : ScriptableObject
     public int chanceOfAppear;
     [Header("Mechanical Properties")]
     public float gearEffect;
+    public float chargePerStep = 0.33f;
+    [Header("Progression Settings")]
+    public int unlockAtLevel = 1; // Ansiklopedide kaçýncý seviyede açýlacak?
+    public string description = "Bu ally hakkýnda kýsa bilgi..."; // Ýstersen açýklama da ekleyebilirsin
 
     [Header("Gameplay Logic")]
     public bool canRotate = true;

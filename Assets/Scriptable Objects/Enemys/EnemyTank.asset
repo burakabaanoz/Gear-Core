@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d935e8068df78be4690776a48f6083b4, type: 3}
+  m_Name: EnemyTank
+  m_EditorClassIdentifier: 
+  enemyName: "D\xFC\u015Fman Tank"
+  enemyHealth: 150
+  enemyMaxHealth: 150
+  moveSpeed: 0.3
+  attackRange: 1
+  attackDamage: 5
+  attackCooldown: 1
+  sprite: {fileID: -6144695337109493344, guid: 076cfb5a08175554eaff65089c985af1, type: 3}
+  attackSound: {fileID: 8300000, guid: 31e59bca7b0c6fc44bfbae43639bb1dc, type: 3}
+  unlockAtLevel: 5
+  description: "Yava\u015F, devasa ve bir o kadar da kal\u0131n kafal\u0131! Vadinin
+    bu iri k\u0131y\u0131m zorbalar\u0131, di\u011Fer k\xFC\xE7\xFCk d\xFC\u015Fmanlara
+    kalkan olmak i\xE7in her zaman en \xF6nde y\xFCr\xFCrler. Ad\u0131mlar\u0131
+    yeri inletir ve canlar\u0131 o kadar y\xFCksektir ki, onlar\u0131 devirmek i\xE7in
+    \xE7arklar\u0131n\u0131n tam bir uyum i\xE7inde \xE7al\u0131\u015F\u0131p t\xFCm
+    ate\u015F g\xFCc\xFCn\xFC \xFCzerlerine bo\u015Faltmas\u0131 gerekir."

@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d935e8068df78be4690776a48f6083b4, type: 3}
+  m_Name: EnemyArcher
+  m_EditorClassIdentifier: 
+  enemyName: DusmanOkcu
+  enemyHealth: 30
+  enemyMaxHealth: 30
+  moveSpeed: 1
+  attackRange: 5
+  attackDamage: 10
+  attackCooldown: 1
+  sprite: {fileID: -2588320807924023526, guid: 631105afb09754b4188be88c7a8a08e9, type: 3}
+  attackSound: {fileID: 8300000, guid: 31e59bca7b0c6fc44bfbae43639bb1dc, type: 3}
+  unlockAtLevel: 1
+  description: "\xD6n saflardaki karma\u015Faya girmekten hi\xE7 ho\u015Flanmayan,
+    kurnaz ve sinsi menzilli birlikler. G\xFCvenli bir mesafeden at\u0131\u015F yapmay\u0131
+    sevdikleri i\xE7in s\xFCrekli arkalarda saklan\u0131rlar. Kafanda aniden beliren
+    oklar\u0131n sorumlusu bu sinir bozucu tiplerdir. Onlar\u0131 olabildi\u011Fince
+    \xE7abuk aradan \xE7\u0131karmak, savunma hatt\u0131n\u0131n rahat bir nefes
+    almas\u0131n\u0131 sa\u011Flar"

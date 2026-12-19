@@ -584,9 +584,11 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemySpawner
   enemyPrefab: {fileID: 6810371701637892566, guid: 154ebe20bf5ea424683a69737c901c36, type: 3}
-  enemyTypes:
-  - {fileID: 11400000, guid: ef78a80b910ccb84da4bf57fac30f953, type: 2}
+  allEnemyTypes:
   - {fileID: 11400000, guid: a941421a4ad7f184baf0cb18beb69071, type: 2}
+  - {fileID: 11400000, guid: ef78a80b910ccb84da4bf57fac30f953, type: 2}
+  - {fileID: 11400000, guid: c9f2b2e786bd5f041b40ca759704f541, type: 2}
+  enemyTypes: []
   spawnPoints:
   - {fileID: 2139048764}
   - {fileID: 1549698680}
@@ -1499,7 +1501,12 @@ MonoBehaviour:
   tutorialOverlay: {fileID: 455974200}
   pointerHand: {fileID: 1052543247}
   waveStartButton: {fileID: 271891484}
+  gemPickupPrefab: {fileID: 0}
+  gemSpawnParent: {fileID: 0}
+  tutorialGemData: {fileID: 0}
   currentState: 0
+  mergeableGearData: {fileID: 0}
+  shopManager: {fileID: 695332102}
 --- !u!4 &351657809
 Transform:
   m_ObjectHideFlags: 0
@@ -2596,6 +2603,8 @@ MonoBehaviour:
   waveUnlockGears:
   - unlockWave: 3
     gearData: {fileID: 11400000, guid: 26588b172d2eb4749ba527d819e268f7, type: 2}
+  - unlockWave: 5
+    gearData: {fileID: 11400000, guid: 2f9bc241032272044b3457a6848853f3, type: 2}
   spacing: {x: 60, y: 10}
   slotPrefab: {fileID: 1542355072892251578, guid: 5c7dda0f549e6ea4296cb035bebfbeff, type: 3}
   gearPrefab: {fileID: 7823441104738008924, guid: 50f07b4374bf1cf4aa912924d4d68631, type: 3}
@@ -2603,12 +2612,23 @@ MonoBehaviour:
   - {fileID: 1140147988}
   - {fileID: 1470560714}
   - {fileID: 1214381744}
-  gearDatas:
+  allAvailableGears:
+  - {fileID: 11400000, guid: 48cc703b62388d54e9e81e9e970eb70e, type: 2}
   - {fileID: 11400000, guid: 8790329af32c1a84f83bb9f8f62b9df5, type: 2}
+  - {fileID: 11400000, guid: 736ad0641b4dfd94c9ad9d493ac82f1f, type: 2}
+  - {fileID: 11400000, guid: a8ffed3f6a4436c4cbcc92eababdb7cf, type: 2}
+  - {fileID: 11400000, guid: 35b05ee170be4b54bb73fe9901435a8b, type: 2}
+  - {fileID: 11400000, guid: 26588b172d2eb4749ba527d819e268f7, type: 2}
+  - {fileID: 11400000, guid: 2f9bc241032272044b3457a6848853f3, type: 2}
+  - {fileID: 11400000, guid: 571b5ae4e0ebd4a4d83d81c78abb39f2, type: 2}
   - {fileID: 11400000, guid: 494f66ddca85cb34f95fe80d1ff784a7, type: 2}
+  - {fileID: 11400000, guid: e68a078ba1048cd44aed242a29d4ede7, type: 2}
+  - {fileID: 11400000, guid: d810164b265b9c4408fff9507b7c9ea8, type: 2}
+  gearDatas: []
+  startingGears:
+  - {fileID: 11400000, guid: 8790329af32c1a84f83bb9f8f62b9df5, type: 2}
   - {fileID: 11400000, guid: 35b05ee170be4b54bb73fe9901435a8b, type: 2}
   - {fileID: 11400000, guid: 736ad0641b4dfd94c9ad9d493ac82f1f, type: 2}
-  firstWaveIndexes: 000000000200000003000000
 --- !u!114 &695332103
 MonoBehaviour:
   m_ObjectHideFlags: 0
